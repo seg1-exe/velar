@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/legal-notice.html", "destination": "/#/legal", "permanent": true },
+    { "source": "/legal-notice", "destination": "/#/legal", "permanent": true },
+    { "source": "/privacy-policy.html", "destination": "/#/privacy", "permanent": true },
+    { "source": "/privacy-policy", "destination": "/#/privacy", "permanent": true }
+  ]
+}

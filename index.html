@@ -1,234 +1,123 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!-- ── SEO : base ─────────────────────────────────────────────────────── -->
+    <!-- SEO (repris de l'ancien site) -->
     <title>VELAR — Creative Studio Paris | CGI, Art Direction, Motion Design</title>
-    <meta name="description" content="VELAR is a Paris-based creative studio specialising in CGI, AI, art direction and narrative production. We craft visual emotional experiences for luxury brands.">
-    <meta name="keywords" content="creative studio Paris, CGI, art direction, motion design, narrative production, luxury, AI, post-production, social-first content, Champs-Élysées">
-    <meta name="author" content="VELAR Studio">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://velar-studio.com/">
+    <meta name="description" content="VELAR is a Paris-based creative studio specialising in CGI, AI, art direction and narrative production. We craft visual emotional experiences for luxury brands." />
+    <meta name="author" content="VELAR Studio" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://velar-studio.com/" />
 
-    <!-- ── SEO : Open Graph (Facebook, LinkedIn, WhatsApp…) ──────────────── -->
-    <meta property="og:type"        content="website">
-    <meta property="og:url"         content="https://velar-studio.com/">
-    <meta property="og:site_name"   content="VELAR Studio">
-    <meta property="og:locale"      content="en_US">
-    <meta property="og:title"       content="VELAR — Creative Studio Paris | CGI, Art Direction, Motion Design">
-    <meta property="og:description" content="A creative studio at the intersection of luxury, modernity, and craftsmanship. CGI, AI, art direction, narrative production.">
-    <meta property="og:image"       content="https://velar-studio.com/medias/velar-og.jpg">
-    <meta property="og:image:type"  content="image/jpeg">
-    <meta property="og:image:alt"   content="VELAR Studio — Paris Creative Studio">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <!-- Partage (Facebook, LinkedIn, WhatsApp…) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://velar-studio.com/" />
+    <meta property="og:site_name" content="VELAR Studio" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="VELAR — Creative Studio Paris | CGI, Art Direction, Motion Design" />
+    <meta property="og:description" content="A creative studio at the intersection of luxury, modernity, and craftsmanship. CGI, AI, art direction, narrative production." />
+    <meta property="og:image" content="https://velar-studio.com/medias/velar-og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="VELAR Studio — Paris Creative Studio" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@velar.___" />
+    <meta name="twitter:title" content="VELAR — Creative Studio Paris" />
+    <meta name="twitter:description" content="A creative studio at the intersection of luxury, modernity, and craftsmanship. CGI, AI, art direction, narrative production." />
+    <meta name="twitter:image" content="https://velar-studio.com/medias/velar-og.jpg" />
 
-    <!-- ── SEO : Twitter Card ────────────────────────────────────────────── -->
-    <meta name="twitter:card"        content="summary_large_image">
-    <meta name="twitter:site"        content="@velar.___">
-    <meta name="twitter:title"       content="VELAR — Creative Studio Paris">
-    <meta name="twitter:description" content="A creative studio at the intersection of luxury, modernity, and craftsmanship. CGI, AI, art direction, narrative production.">
-    <meta name="twitter:image"       content="https://velar-studio.com/medias/velar-og.jpg">
-
-    <!-- ── SEO : JSON-LD Organisation ───────────────────────────────────── -->
+    <!-- Organisation (données structurées pour les moteurs de recherche) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "VELAR Studio",
-      "url": "https://velar-studio.com",
-      "logo": "https://velar-studio.com/logoBlack.png",
-      "image": "https://velar-studio.com/medias/velar-og.jpg",
-      "description": "A Paris-based creative studio at the intersection of luxury, modernity, and craftsmanship. Specialising in CGI, AI, art direction, motion design and narrative production.",
-      "email": "hello@velar-studio.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "66 Avenue des Champs-Élysées",
-        "addressLocality": "Paris",
-        "postalCode": "75008",
-        "addressCountry": "FR"
-      },
-      "sameAs": [
-        "https://www.instagram.com/velar.___"
-      ],
-      "knowsAbout": [
-        "CGI",
-        "Artificial Intelligence",
-        "Art Direction",
-        "Motion Design",
-        "Narrative Production",
-        "Post-Production",
-        "Social-First Content",
-        "Luxury"
-      ]
-    }
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "VELAR Studio",
+        "url": "https://velar-studio.com",
+        "logo": "https://velar-studio.com/logo-black.png",
+        "image": "https://velar-studio.com/medias/velar-og.jpg",
+        "description": "A Paris-based creative studio at the intersection of luxury, modernity, and craftsmanship. Specialising in CGI, AI, art direction, motion design and narrative production.",
+        "email": "hello@velar-studio.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "66 Avenue des Champs-Élysées",
+          "addressLocality": "Paris",
+          "postalCode": "75008",
+          "addressCountry": "FR"
+        },
+        "sameAs": ["https://www.instagram.com/velar.___"],
+        "knowsAbout": ["CGI", "Artificial Intelligence", "Art Direction", "Motion Design", "Narrative Production", "Post-Production", "Social-First Content", "Luxury"]
+      }
     </script>
 
-    <!-- ── Performance : preconnect CDN ─────────────────────────────────── -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-
-    <!-- ── Favicon ───────────────────────────────────────────────────────── -->
-    <link rel="icon"             href="/medias/icon.png" type="image/png">
-    <link rel="apple-touch-icon" href="/medias/icon.png">
-
-    <!-- ── Styles ────────────────────────────────────────────────────────── -->
-    <link rel="stylesheet" href="/reset.css">
-    <link rel="stylesheet" href="/style.css">
-
-    <meta name="cf-2fa-verify" content="false">
-    <!-- data-cfasync="false" tells Cloudflare not to obfuscate anything on this page -->
-    <script data-cfasync="false">/* velar */</script>
+    <link rel="icon" href="/medias/icon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/medias/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Thème appliqué avant le premier rendu pour éviter un flash
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('velar-theme') || 'dark';
+      } catch (e) {}
+      // Intro : une seule fois par visite, seulement en arrivant directement sur la home.
+      // INTRO_EACH_LOAD = true (pour travailler dessus) : rejouée à chaque chargement de la home.
+      var INTRO_EACH_LOAD = false;
+      try {
+        var home = !location.hash || location.hash === '#' || location.hash === '#/';
+        var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (home && !still && (INTRO_EACH_LOAD || !sessionStorage.getItem('velar-intro'))) {
+          sessionStorage.setItem('velar-intro', '1');
+          document.documentElement.classList.add('is-intro', 'is-intro-cover');
+        }
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <div class="loader"></div>
-    <div class="motion-blur-overlay"></div>
+    <!-- Filtres SVG des effets texte, créés par main.js (un par titre) -->
+    <svg id="fx-defs" width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs></defs>
+    </svg>
 
-    <!-- ─────────────────────────────────────────────
-         DESKTOP NAVBAR (hidden on mobile)
-    ───────────────────────────────────────────── -->
-    <header class="desktop-nav">
-      <img class="desktop-nav__logo" src="/logoWhite.png" alt="Velar logo" draggable="false">
-      <span class="desktop-nav__project-title"></span>
-      <nav class="desktop-nav__links">
-        <button class="desktop-nav__btn" id="nav-index-case" style="display:none">INDEX/ CASE</button>
-        <button class="desktop-nav__btn" id="nav-info">INFO</button>
+    <header class="site-header">
+      <a href="#/" class="logo" aria-label="Velar, back to work">
+        <img class="logo__img" src="/logo-white.png" alt="Velar" draggable="false" />
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#/" data-nav="work">Work</a>
+        <a href="#/playground" data-nav="playground">Playground</a>
+        <a href="#/about" data-nav="about">About</a>
+        <a href="#/contact" data-nav="contact">Contact</a>
+        <button class="theme-toggle" type="button"></button>
       </nav>
+      <button class="menu-toggle mono" type="button" aria-expanded="false" aria-controls="menu">menu</button>
     </header>
 
-    <!-- ─────────────────────────────────────────────
-         HOME — slides injectés depuis data.json
-    ───────────────────────────────────────────── -->
-    <main class="slides-container"></main>
-
-    <!-- Curseur "CLICK FOR MORE" — page d'accueil, desktop uniquement -->
-    <div class="explore-cursor" aria-hidden="true">CLICK FOR MORE</div>
-
-    <!-- Mobile logo -->
-    <img class="logo-fixed" src="/logoWhite.png" alt="Velar logo" draggable="false">
-
-    <!-- ─────────────────────────────────────────────
-         DESKTOP PROJECT PAGE — horizontal gallery
-    ───────────────────────────────────────────── -->
-    <div class="project-page" id="project-page">
-
-      <!-- Project page nav -->
-      <header class="project-nav">
-        <img class="project-nav__logo" src="/logoBlack.png" alt="Velar logo" draggable="false" id="project-logo-back">
-        <nav style="display:flex;gap:48px;align-items:center;">
-          <button class="project-nav__btn" id="project-info-btn">INFO</button>
-        </nav>
-      </header>
-
-      <!-- Horizontal scrolling track — panels injectés depuis data.json -->
-      <div class="project-track-wrapper" id="project-track-wrapper">
-        <div class="project-track" id="project-track"></div>
-      </div><!-- /.project-track-wrapper -->
-
-      <!-- Bottom info panel: project meta, always visible -->
-      <div class="project-info-panel" id="project-info-panel">
-        <div class="project-info-meta" id="project-info-meta">
-          <div class="project-info-meta__title" id="project-info-meta-title"></div>
-          <div class="project-info-meta__description" id="project-info-meta-desc"></div>
-          <div class="project-info-meta__credits" id="project-info-meta-credits"></div>
-          <div class="project-info-meta__date" id="project-info-meta-date"></div>
+    <!-- Menu plein écran (mobile) -->
+    <div class="menu" id="menu" hidden>
+      <nav class="menu__links" aria-label="Main">
+        <a href="#/" data-nav="work"><span class="display">Work</span></a>
+        <a href="#/playground" data-nav="playground"><span class="display">Playground</span></a>
+        <a href="#/about" data-nav="about"><span class="display">About</span></a>
+        <a href="#/contact" data-nav="contact"><span class="display">Contact</span></a>
+      </nav>
+      <div class="menu__foot mono">
+        <a class="menu__mail" href="#/contact"></a>
+        <a href="https://instagram.com/velar.___" target="_blank" rel="noopener noreferrer">@velar.______</a>
+        <div class="menu__row">
+          <button class="theme-toggle theme-toggle--label" type="button"></button>
+          <a href="#/legal">legal</a>
         </div>
-      </div>
-
-    </div><!-- /#project-page -->
-
-    <!-- ─────────────────────────────────────────────
-         INDEX / CASE OVERLAY
-    ───────────────────────────────────────────── -->
-    <div class="gallery-overlay" id="gallery-overlay">
-
-      <!-- Header -->
-      <header class="gallery-nav hidden-mobile">
-        <img class="gallery-nav__logo hidden-mobile" src="/logoBlack.png" alt="Velar logo" draggable="false" id="gallery-logo">
-        <nav class="gallery-nav__tabs hidden-mobile">
-          <button class="gallery-tab" id="tab-index" data-tab="index">INDEX</button>
-          <button class="gallery-tab" id="tab-case"  data-tab="case">CASE</button>
-        </nav>
-        <button class="gallery-nav__info hidden-mobile" id="gallery-info-btn">INFO</button>
-      </header>
-
-      <!-- INDEX view — même layout que CASE, peuplé via JS -->
-      <div class="gallery-view" id="view-index">
-        <div class="gallery-case" id="index-grid"></div>
-      </div>
-
-      <!-- CASE view — images du dossier case/, peuplées via JS -->
-      <div class="gallery-view" id="view-case" style="display:none">
-        <div class="gallery-case" id="case-grid"></div>
-      </div>
-
-    </div><!-- /#gallery-overlay -->
-
-
-    <div class="about-overlay">
-
-      <div class="about-container">
-
-        <!-- Top bar: logo left, BACK right -->
-        <div class="about-topbar">
-          <img class="about-logo" src="/logoBlack.png" alt="Velar logo" draggable="false" onclick="closeAbout()">
-          <button class="about-back" aria-label="Back"><span aria-hidden="true">&uarr;</span> BACK</button>
-        </div>
-
-        <!-- Description + services -->
-        <div class="about-description">
-          <p>
-            We are a creative studio at the intersection of luxury, modernity, and craftsmanship.
-            Our approach is rooted in creation, experimentation, and the art of "crafting the unseen."
-            As a true accelerator of images, Velar designs visual emotional experiences that tell, resonate, and transform.
-          </p>
-          <div class="about-services">
-            <div class="service-label">Services</div>
-            <ul class="service-list">
-              <li>Brand Storytelling</li>
-              <li>CGI & VFX</li>
-              <li>Filmmaking</li>
-              <li>Motion Design</li>
-              <li>Post Production</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Creative visual (ASCII video) — pulled up, right-aligned -->
-        <div class="about-visual">
-          <div class="ascii-video" id="about-ascii-video" aria-label="VELAR studio creative visual"></div>
-        </div>
-
-        <!-- Address row -->
-        <div class="about-middle">
-          <address class="about-address">
-            Paris based (FR)<br>
-            66 Avenue des Champs-Élysées,<br>
-            75008 Paris, France
-          </address>
-        </div>
-
-        <!-- Footer: email + instagram -->
-        <footer class="about-footer">
-          <span id="velar-contact-email" class="contact-link"></span>
-          <a href="https://instagram.com/velar.___" target="_blank" rel="noopener noreferrer" class="contact-link">
-            @velar.______
-          </a>
-        </footer>
-
-        <!-- Legal links -->
-        <nav class="about-legal">
-          <a href="/legal-notice.html" class="legal-link">Legal Notice</a>
-          <a href="/privacy-policy.html" class="legal-link">Privacy Policy</a>
-        </nav>
-
       </div>
     </div>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" integrity="sha512-16esztaSRplJROstbIIdwX3N97V1+pZvV33ABoG1H2OyTttBxEGkTsoIVsiP1iaTtM8b3+hu2kB6pQ4Clr5yug==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Observer.min.js" integrity="sha512-7xTD1meeGGoAzwZKA0Z8YelV3qAvRltuwACWXpnxtneF7VAMztOTAi3t4laVSaE4Znq4LMPeGUIYWEvKEk5r3Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="main.js"></script>
-    <script src="ascii-video.js"></script>
+    <main id="view" class="view"></main>
+
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
