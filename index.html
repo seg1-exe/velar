@@ -64,9 +64,9 @@
       try {
         document.documentElement.dataset.theme = localStorage.getItem('velar-theme') || 'dark';
       } catch (e) {}
-      // Intro : une seule fois par visite, seulement en arrivant directement sur la home.
-      // INTRO_EACH_LOAD = true (pour travailler dessus) : rejouée à chaque chargement de la home.
-      var INTRO_EACH_LOAD = false;
+      // Intro : à chaque chargement de la home (en arrivant directement dessus, pas en y
+      // revenant depuis une autre page du site). INTRO_EACH_LOAD = false : une seule fois par visite.
+      var INTRO_EACH_LOAD = true;
       try {
         var home = !location.hash || location.hash === '#' || location.hash === '#/';
         var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

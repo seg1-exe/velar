@@ -28,10 +28,10 @@ npm run dev
 
 ## Intro
 
-Une seule fois par visite (session du navigateur), et seulement quand on arrive directement sur la home. Le grand logo se forme par taches au centre comme les titres, puis tout l'écran d'intro (fond et logo compris) se défait en taches aux bords flous, le même effet que le rideau entre les pages et la formation des vidéos, et laisse apparaître la home (dont le titre, les textes, la navigation et la vidéo se forment à ce moment-là). Le logo ne se déplace pas. Environ 2,2 s (ouverture en taches : 0,65 s). Désactivée avec « réduire les animations ».
+À chaque chargement de la home : quand on arrive directement dessus ou qu'on la recharge (pas quand on y revient depuis une autre page du site). Le grand logo se forme par taches au centre comme les titres, puis tout l'écran d'intro (fond et logo compris) se défait en taches aux bords flous, le même effet que le rideau entre les pages et la formation des vidéos, et laisse apparaître la home (dont le titre, les textes, la navigation et la vidéo se forment à ce moment-là). Le logo ne se déplace pas. Environ 2,2 s (ouverture en taches : 0,65 s). Désactivée avec « réduire les animations ».
 
-- Décision prise dans `index.html` (avant le premier rendu, pour ne jamais voir la page avant l'intro) ; mémorisée dans `sessionStorage` (`velar-intro`). Pour la revoir : nouvel onglet, ou `sessionStorage.removeItem('velar-intro')` dans la console puis recharger.
-- Pour travailler dessus : `INTRO_EACH_LOAD = true` dans `index.html` la rejoue à chaque chargement de la home (à remettre à `false` avant de mettre en ligne).
+- Décision prise dans `index.html` (avant le premier rendu, pour ne jamais voir la page avant l'intro).
+- `INTRO_EACH_LOAD` dans `index.html` : `true` (actuel) = à chaque chargement de la home ; `false` = une seule fois par visite (session du navigateur, mémorisée dans `sessionStorage`, `velar-intro`).
 - Réglages dans `src/main.js` : `INTRO_OPEN` (moment de l'ouverture), `INTRO_OPEN_DURATION` (durée de l'ouverture en taches), `INTRO_PREFORM` (la home commence à se former un peu avant l'ouverture, pour être déjà là sous les taches) ; flou des taches : `CURTAIN_SOFT`.
 
 ## Navigation et transitions
